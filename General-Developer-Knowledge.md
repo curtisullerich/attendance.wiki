@@ -3,3 +3,7 @@ Welcome to the attendance wiki!
 JSP syntax cheatsheet: http://ndpsoftware.com/JSPXMLCheatSheet.html
 
 Student staff can submit forms, but  they can't be marked as absent via the mobile app. This is intentional, but take note of it.
+
+Early checkouts have the same grading penalty as tardies.
+
+The 30+ min tardy changing to absence rule is no longer in effect.
