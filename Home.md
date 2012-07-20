@@ -1,0 +1,1 @@
+Welcome to the Attendance wiki. This is mainly a place for general knowledge for developers and users of the system.
