@@ -10,3 +10,5 @@ A form C for an absence automatically approves any absence, tardy, or early chec
 
 **Form B**
 A form B for an absence request assumes that the student will be excused for any absence that day, not just a 4:30-5:50. If rehearsal is at a non-standard time for some reason, it's best practice to review submissions for this day.
+
+If for some reason a student must both arrive late and then leave early, OR leave early and then come back to band due to a class, he or she must submit two separate forms.
