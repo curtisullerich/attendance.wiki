@@ -9,6 +9,6 @@ A form C for a tardy will automatically approve any tardy on a day with a check-
 A form C for an absence automatically approves any absence, tardy, or early checkout on the day listed on the form.
 
 **Form B**
-A form B for an absence request assumes that the student will be excused for any absence that day, not just a 4:30-5:50. If rehearsal is at a non-standard time for some reason, it's best practice to review submissions for this day.
+A form B will automatically approve any absence that falls within the class times, including the buffer submitted with the form. This means that it should account for the same class conflict for slightly different rehearsal times (starting early or ending late). Entire absences are excused when the class's start and end times (including buffer) eclipse the start and end times of a rehearsal. A form B will never automatically approve an absence from a rehearsal.
 
 If for some reason a student must both arrive late and then leave early, OR leave early and then come back to band due to a class, he or she must submit two separate forms.
