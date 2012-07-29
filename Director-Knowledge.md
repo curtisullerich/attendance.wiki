@@ -7,3 +7,6 @@ After a form D has been approved by both the director and the person for whom th
 A form C for a tardy will automatically approve any tardy on a day with a check-in prior or equal to the time listed on the form, regardless of the start/end times of the event. The converse is true of an early checkout.
 
 A form C for an absence automatically approves any absence, tardy, or early checkout on the day listed on the form.
+
+**Form B**
+A form B for an absence request assumes that the student will be excused for any absence that day, not just a 4:30-5:50. If rehearsal is at a non-standard time for some reason, it's best practice to review submissions for this day.
