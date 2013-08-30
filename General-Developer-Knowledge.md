@@ -9,3 +9,10 @@ The 30+ min tardy changing to absence rule is no longer in effect.
 See this page for the distinction between Calendar.roll and Calendar.add: http://stackoverflow.com/questions/2504141/calendar-add-vs-roll-when-do-we-use-it
 
 DELETE  v1_User WHERE email  = 'ccu@iastate.edu'
+
+##Setting up your dev environment
+Install [Eclipse](eclipse.org/downloads/)  
+Set up Eclipse for GAE [development](https://developers.google.com/appengine/docs/java/tools/eclipse)
+Under window > preferences, search for "compiler" and set the compiler compliance level to 1.6.
+You may need to install JDK 6 and set preferences > java > Installed JREs to JDK 6.
+I ran into a problem with the jdk vs jre, but this [SO answer](http://stackoverflow.com/questions/13938995/google-app-engine-jsp-cant-deploy-java-lang-runtimeexception-cannot-get-the-s) helped.
