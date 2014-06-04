@@ -16,3 +16,13 @@ Set up Eclipse for GAE [development](https://developers.google.com/appengine/doc
 Under window > preferences, search for "compiler" and set the compiler compliance level to 1.6.  
 You may need to install JDK 6 and set preferences > java > Installed JREs to JDK 6.  
 I ran into a problem with the jdk vs jre, but this [SO answer](http://stackoverflow.com/questions/13938995/google-app-engine-jsp-cant-deploy-java-lang-runtimeexception-cannot-get-the-s) helped.
+
+###JRE version is 1.6.0; 1.7.0 or later is needed to run Google Plugin for Eclipse
+Three things to check:  
+Make sure eclipse.ini has the -vm flag set to the right JDK. For instance, mine is  
+-vm  
+/usr/lib/jvm/java-7-openjdk-amd64/bin/java  
+  
+Check the Java Build Path in Eclipse properties for the project and make sure the JRE System Library is java-7.  
+  
+Check that the Java Compiler for the project is set to 1.7
